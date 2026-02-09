@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Mica das Boss | Atelier de Moda</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">Mica das Boss</div>
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Nosso Formulário</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#galeria">Galeria</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+        <h1>Elegância que Veste Poder</h1>
+        <p>Moda feminina feita sob medida para mulheres de atitude</p>
+        <button onclick="scrollToSection()">Contactar Agora/ Silvina Bento Martins.</button>
+    </section>
+
+    <!-- SOBRE -->
+    <h1>CONTEÚDO: INTRODUÇÃO AO CSS</h1>
+    <p>
+        <p> O que é CSS?</p>
+        CSS significa Cascading Style Sheets (Folhas de Estilo em Cascata).</p>
+    <br>
+    <p>O CSS é uma linguagem usada para dar estilo às páginas Web criadas com HTML. <br> Enquanto o HTML serve para estruturar o conteúdo (textos, imagens, botões), o CSS é responsável pela aparência visual da página.</p>
+    <h2>Exemplos do que o CSS faz:</h2>
+    <ul> Mudar cores dos textos; </ul>
+    <ul> Alterar o tamanho das letras;
+        <ul>
+            <ul> Definir cores de fundo;</ul>
+            <ul> Posicionar elementos na página.</ul>
+            <ul>Posicionar elementos na página.</ul>
+            <p>Sem CSS, as páginas Web ficam simples, sem cores e pouco atractivas.</p>
+            <br>
+            <h2>Importância do CSS no Desenvolvimento Web</h2>
+            <p>O CSS é muito importante porque:</p>
+            <p>• Melhora a aparência dos sites, tornando-os mais bonitos e organizados;</p>
+            <p>• Facilita a leitura do conteúdo;</p>
+            <p>• Permite a separação entre conteúdo e design:</p>
+            <p>o HTML → conteúdo</p>
+            <p>o CSS → aparência</p>
+            <p>• Ajuda a manter e actualizar os sites com mais facilidade;</p>
+            <p>• Garante uma melhor experiência do utilizador.</p>
+            <p>Hoje em dia, praticamente todos os sites usam CSS.</p> <br>
+            <h2>Tipos de Folhas de Estilo CSS</h2>
+            <p>Existem três formas principais de aplicar CSS em uma página HTML:</p>
+            <p>CSS Inline</p>
+            <p>O CSS inline é aplicado directamente dentro da tag HTML. Exemplo:
+                <p style="color: blue;">Este texto é azul</p>
+                Características: • É simples e rápido; • Serve para pequenas alterações; • Não é recomendado para páginas grandes.</p>
+            <p>CSS Interna (Internal CSS)</p>
+            <p>O CSS interno é escrito dentro da própria página HTML, usando a tag
+                <style>
+                    Exemplo: <style>p {
+                        color: green;
+                    }
+                </style>
+            </p>
+            <h2>Características:</h2>
+            <p>• Organiza melhor o código que o CSS inline; • Aplica estilo a vários elementos ao mesmo tempo; • É usado quando o estilo é apenas para uma página 3.3 CSS Externa (External CSS) O CSS externo é escrito num ficheiro separado com a extensão
+                .css.
+            </p>
+            <p>Exemplo do ficheiro estilo.css:</p>
+            <br>
+            <p>p { color: red; } Ligação no HTML:
+                <link rel="stylesheet" href="estilo.css">
+            </p>
+            <p>Características:</p>
+            <p>• É a forma mais usada e recomendada; • Permite reutilizar o mesmo estilo em várias páginas; • Facilita a manutenção do site. 4. Comparação Simples dos Tipos de CSS Tipo de CSS Onde é aplicado Quando usar Inline Dentro da tag HTML Pequenas
+                alterações Interna Dentro da página HTML Estilo para uma única página</p>
+            <br>
+            <p>Tipo de CSS Onde é aplicado Quando usar</p>
+            <p>Externa Ficheiro .css separado Projetos grandes e profissionais</p>
+
+            <!-- SERVIÇOS -->
+            <section id="servicos" class="section servicos">
+                <h2>Nossos Serviços</h2>
+                <div class="cards">
+                    <div class="card">Vestidos Personalizados</div>
+                    <div class="card">Roupas Sociais</div>
+                    <div class="card">Moda Casual Feminina</div>
+                    <div class="card">Ajustes e Remodelações</div>
+                </div>
+            </section>
+
+            <!-- GALERIA -->
+            <section id="galeria" class="section galeria">
+                <h2>Galeria</h2>
+                <div class="galeria-grid">
+                    <div class="foto">Modelo 1</div>
+                    <div class="foto">Modelo 2</div>
+                    <div class="foto">Modelo 3</div>
+                    <div class="foto">Modelo 4</div>
+                </div>
+            </section>
+
+            <!-- CONTACTO -->
+            <section id="contacto" class="section contacto">
+                <h2>Contacto</h2>
+                <form>
+                    <input type="text" placeholder="Seu nome" required>
+                    <input type="email" placeholder="Seu email" required>
+                    <textarea placeholder="Mensagem"></textarea>
+                    <button type="submit">Enviar Mensagem</button>
+                </form>
+            </section>
+            <br>
+            <h1>Nosso Formulário</h1>
+
+            <!-- FOOTER -->
+            <footer>
+                <p>© 2026 Mica das Boss | Atelier de Moda</p>
+            </footer>
+
+            <script src="script.js"></script>
+</body>
+
+</html>

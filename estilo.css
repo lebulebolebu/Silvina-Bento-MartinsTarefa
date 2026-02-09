@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fff;
+    color: #333;
+}
+
+
+/* HEADER */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #c2185b;
+    color: white;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+/* HERO */
+
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("https://images.unsplash.com/photo-1520975916090-3105956dac38") center/cover;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+}
+
+.hero p {
+    margin: 15px 0;
+    font-size: 18px;
+}
+
+.hero button {
+    padding: 12px 25px;
+    border: none;
+    background: #c2185b;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#sobre {
+    text-align: left;
+}
+
+
+/* SECTIONS */
+
+.section {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.section h2 {
+    color: #c2185b;
+    margin-bottom: 20px;
+}
+
+
+/* SERVIÇOS */
+
+.servicos .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #f8bbd0;
+    padding: 30px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+
+/* GALERIA */
+
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.foto {
+    background: #f48fb1;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+
+/* CONTACTO */
+
+.contacto form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.contacto input,
+.contacto textarea {
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+.contacto button {
+    padding: 10px;
+    background: #c2185b;
+    color: white;
+    border: none;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #880e4f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+
+/* RESPONSIVO */
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+    }
+    nav {
+        margin-top: 10px;
+    }
+}
